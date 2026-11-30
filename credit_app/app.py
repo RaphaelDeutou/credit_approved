@@ -21,18 +21,9 @@ st.markdown(
             --hero-start: #0f4c81;
             --hero-end: #1e88e5;
         }
-<<<<<<< HEAD
-        .carte {
-            background-color: #4d4e50;
-            border-radius: 10px;
-            padding: 1.5rem;
-            border-left: 5px solid #3498db;
-            margin: 1rem 0;
-=======
 
         .stApp {
             background: linear-gradient(180deg, rgba(248,251,255,0.85), rgba(240,246,255,0.95));
->>>>>>> e252f9b (Amelioration UI Streamlit et robustesse prediction)
         }
 
         [data-testid="stAppViewContainer"] {
@@ -99,13 +90,6 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-<<<<<<< HEAD
-# ---- Contenu ----
-st.markdown('<div class="titre-principal">Système d\'Analyse de Crédit</div>',
-            unsafe_allow_html=True)
-
-st.markdown("---")
-=======
 st.markdown(
     """
     <div class="hero">
@@ -115,40 +99,9 @@ st.markdown(
     """,
     unsafe_allow_html=True,
 )
->>>>>>> e252f9b (Amelioration UI Streamlit et robustesse prediction)
 
 col1, col2, col3 = st.columns(3)
 with col1:
-<<<<<<< HEAD
-    st.markdown("""
-    <div class="carte">
-        <h3>Analyse Individuelle</h3>
-        <p>Analysez un dossier de crédit client en temps réel.
-        Obtenez une décision immédiate avec explication détaillée.</p>
-    </div>
-    """, unsafe_allow_html=True)
-
-with col2:
-    st.markdown("""
-    <div class="carte">
-        <h3 >Analyse en Masse</h3>
-        <p>Importez un fichier CSV pour analyser
-        plusieurs dossiers simultanément et exportez les résultats.</p>
-    </div>
-    """, unsafe_allow_html=True)
-
-with col3:
-    st.markdown("""
-    <div class="carte">
-        <h3>Dashboard</h3>
-        <p>Visualisez les statistiques globales,
-        les tendances et les performances du modèle.</p>
-    </div>
-    """, unsafe_allow_html=True)
-
-st.markdown("---")
-st.info("<<< Utilisez le menu latéral pour naviguer entre les pages.")
-=======
     st.markdown(
         """
         <div class="card">
@@ -181,4 +134,3 @@ with col3:
 
 st.markdown("---")
 st.info("Utilisez le menu latéral pour naviguer entre les différentes vues et lancer une analyse en quelques clics.")
->>>>>>> e252f9b (Amelioration UI Streamlit et robustesse prediction)

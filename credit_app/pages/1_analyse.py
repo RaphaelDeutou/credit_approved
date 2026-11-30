@@ -16,11 +16,6 @@ from credit_app.prediction_service import PredictionServiceError, backend_label,
 
 st.set_page_config(page_title="Analyse Individuelle", page_icon="📋", layout="wide")
 
-<<<<<<< HEAD
-st.title("Analyse d'un Dossier de Credit")
-st.caption(f"Source de prediction active : {backend_label()}")
-st.markdown("Remplissez le formulaire ci-dessous pour obtenir une decision.")
-=======
 st.title("Analyse d'un Dossier de Crédit")
 st.caption(f"Source de prédiction active : {backend_label()}")
 st.markdown("Remplissez le formulaire ci-dessous pour obtenir une décision rapide et lisible.")
@@ -28,7 +23,6 @@ st.markdown("Remplissez le formulaire ci-dessous pour obtenir une décision rapi
 with st.expander("💡 Conseils de saisie", expanded=False):
     st.write("- Privilégiez des valeurs réalistes pour les montants et durées.\n- Un profil stable, avec des antécédents rassurants, améliore généralement le score.\n- Si le modèle principal est indisponible, l’application bascule automatiquement sur une logique de secours.")
 
->>>>>>> e252f9b (Amelioration UI Streamlit et robustesse prediction)
 st.markdown("---")
 
 

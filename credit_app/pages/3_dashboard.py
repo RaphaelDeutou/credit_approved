@@ -8,12 +8,8 @@ import plotly.express as px
 import numpy as np
 
 st.set_page_config(page_title="Dashboard", page_icon="📊", layout="wide")
-<<<<<<< HEAD
-st.title("Dashboard — Statistiques Globales")
-=======
 st.title("Dashboard — Statistiques globales")
 st.caption("Vue synthétique des volumes, des scores et des risques observés.")
->>>>>>> e252f9b (Amelioration UI Streamlit et robustesse prediction)
 
 np.random.seed(42)
 n = 500
@@ -73,31 +69,6 @@ with tab2:
         )
         st.plotly_chart(fig3, use_container_width=True)
 
-<<<<<<< HEAD
-with col_g3:
-    fig3 = px.box(
-        df_dash, x="decision", y="montant_credit",
-        color="decision",
-        color_discrete_map={"ACCORD": "#2ecc71", "REFUS": "#e74c3c"},
-        title="Montant du crédit par décision"
-    )
-    st.plotly_chart(fig3, use_container_width=True)
-
-with col_g4:
-    fig4 = px.bar(
-        df_dash.groupby("niveau_risque").size().reset_index(name="count"),
-        x="niveau_risque", y="count",
-        color="niveau_risque",
-        color_discrete_map={
-            "Faible"    : "#2ecc71",
-            "Modéré"    : "#f39c12",
-            "Élevé"     : "#e67e22",
-            "Très élevé": "#e74c3c"
-        },
-        title="Répartition par niveau de risque"
-    )
-    st.plotly_chart(fig4, use_container_width=True)
-=======
     with col_g4:
         fig4 = px.bar(
             df_dash.groupby("niveau_risque").size().reset_index(name="count"),
@@ -113,4 +84,3 @@ with col_g4:
             title="Répartition par niveau de risque",
         )
         st.plotly_chart(fig4, use_container_width=True)
->>>>>>> e252f9b (Amelioration UI Streamlit et robustesse prediction)
